@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   PROFESSIONAL SIDEBAR STYLE
+========================= */
+/* sidebar : icone au‑dessus du libellé */
+@layer components {
+
+    .sidebar .nav-link {
+        @apply tw-flex tw-flex-col tw-items-center tw-justify-center
+               tw-gap-1
+               tw-text-center;
+    }
+
+    .sidebar .nav-link i {
+        @apply tw-text-lg;
+    }
+    
+
+}
